@@ -1,0 +1,6 @@
+.env
+tickets.db
+tickets_v2.db
+tickets_v3.db
+tickets_simple.db
+__pycache__/
